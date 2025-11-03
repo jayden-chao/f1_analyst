@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>F1 Race Predictor</h1>
+        <form id="predictForm">
+            <label for="driver_name">Driver Name:</label>
+            <input type="text" id="driver_name" required>
+
+            <label for="circuit_name">Circuit Name:</label>
+            <input type="text" id="circuit_name" required>
+
+            <label for="qualify_pos">Qualifying Position:</label>
+            <input type="number" id="qualify_pos" min="1" max="20" required>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    
+</body>
+</html>
